@@ -1,0 +1,287 @@
+<!-- SEZIONE INFOGRAFICA: STRATEGIA, MARKETING & AI -->
+<section class="marketing-infographic">
+    
+    <!-- Intestazione Sezione -->
+    <div class="mkt-header">
+        <span class="mkt-badge"><i class="fa-solid fa-brain"></i> Marketing & Innovation</span>
+        <h2>01. Strategia e Marketing Aumentato</h2>
+        <p>Sviluppiamo la tua presenza sul mercato unendo la visione strategica tradizionale alle più avanzate tecnologie di <strong>Intelligenza Artificiale</strong> per accelerare la crescita della tua attività.</p>
+    </div>
+
+    <!-- Griglia dei 3 Pilastri Strategici -->
+    <div class="mkt-grid">
+        
+        <!-- Pilastro 1 -->
+        <div class="mkt-card">
+            <div class="mkt-icon-wrap c-blue">
+                <i class="fa-solid fa-crosshairs"></i>
+            </div>
+            <h3>Posizionamento di Precisione</h3>
+            <p>Non andiamo a intuito. Utilizziamo algoritmi di <strong>AI predittiva</strong> per analizzare enormi volumi di dati di mercato, anticipare i trend del tuo settore e identificare la nicchia di clienti più redditizia per il tuo business.</p>
+            <ul class="mkt-list">
+                <li><i class="fa-solid fa-check text-blue"></i> Analisi concorrenza guidata da AI</li>
+                <li><i class="fa-solid fa-check text-blue"></i> Definizione del Target Ideale (Buyer Personas)</li>
+            </ul>
+        </div>
+
+        <!-- Pilastro 2 -->
+        <div class="mkt-card">
+            <div class="mkt-icon-wrap c-orange">
+                <i class="fa-solid fa-rocket"></i>
+            </div>
+            <h3>Strategie di Go-to-Market</h3>
+            <p>Creiamo l'architettura della tua presenza online e offline. Sviluppiamo funnel di vendita ottimizzati e piani di comunicazione su misura che convertono i semplici visitatori in clienti fidelizzati.</p>
+            <ul class="mkt-list">
+                <li><i class="fa-solid fa-check text-orange"></i> Funnel di vendita automatizzati</li>
+                <li><i class="fa-solid fa-check text-orange"></i> Copywriting persuasivo e piani editoriali</li>
+            </ul>
+        </div>
+
+        <!-- Pilastro 3 -->
+        <div class="mkt-card font-ai-highlight">
+            <div class="mkt-icon-wrap c-purple">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+            </div>
+            <h3>Innovazione dei Processi con AI</h3>
+            <p>Abbattiamo i tempi di esecuzione e ottimizziamo i costi di gestione. Implementiamo strumenti di <strong>AI Generativa e Automation</strong> nei tuoi flussi di lavoro quotidiani per la creazione di contenuti, l'assistenza clienti e la lead generation.</p>
+            <ul class="mkt-list">
+                <li><i class="fa-solid fa-check text-purple"></i> Integrazione di AI nei flussi aziendali</li>
+                <li><i class="fa-solid fa-check text-purple"></i> Reportistica e KPI monitorati in tempo reale</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <!-- Timeline Orizzontale Infografica: Il Flusso di Lavoro -->
+    <div class="mkt-flow-container">
+        <h4 class="flow-title">Il Flusso Operativo in 4 Step</h4>
+        <div class="mkt-flow">
+            <div class="flow-step">
+                <div class="flow-circle">1</div>
+                <h5>Audit Dedicato</h5>
+                <p>Analisi dello stato attuale e mappatura delle opportunità digitali.</p>
+            </div>
+            <div class="flow-step">
+                <div class="flow-circle">2</div>
+                <h5>AI Setup</h5>
+                <p>Addestramento e integrazione dei modelli AI specifici per il tuo settore.</p>
+            </div>
+            <div class="flow-step">
+                <div class="flow-circle">3</div>
+                <h5>Lancio & Tuning</h5>
+                <p>Attivazione delle campagne e ottimizzazione continua basata sui dati.</p>
+            </div>
+            <div class="flow-step">
+                <div class="flow-circle">4</div>
+                <h5>Scalabilità</h5>
+                <p>Automazione dei processi per far crescere il business senza sovraccarichi.</p>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+<!-- STILI CSS DEDICATI ALL'INFOGRAFICA -->
+<style>
+    .marketing-infographic {
+        max-width: 1100px;
+        margin: 4rem auto;
+        padding: 3rem 2rem;
+        background: #ffffff;
+        border-radius: 24px;
+        box-shadow: 0 10px 40px rgba(0,0,0,0.03);
+    }
+
+    .mkt-header {
+        text-align: center;
+        max-width: 750px;
+        margin: 0 auto 3.5rem auto;
+    }
+
+    .mkt-badge {
+        background: rgba(37, 99, 235, 0.1);
+        color: #2563eb;
+        font-size: 0.8rem;
+        font-weight: 700;
+        padding: 0.4rem 1.2rem;
+        border-radius: 50px;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        margin-bottom: 1rem;
+        text-transform: uppercase;
+    }
+
+    .mkt-header h2 {
+        font-size: 2rem;
+        color: #0f172a;
+        margin-bottom: 1rem;
+        font-weight: 700;
+    }
+
+    .mkt-header p {
+        color: #64748b;
+        font-size: 1rem;
+        line-height: 1.6;
+    }
+
+    /* Griglia delle Schede dell'Infografica */
+    .mkt-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2rem;
+        margin-bottom: 4rem;
+    }
+
+    .mkt-card {
+        background: #f8fafc;
+        border-radius: 16px;
+        padding: 2rem;
+        border: 1px solid #e2e8f0;
+        transition: all 0.3s ease;
+    }
+
+    .mkt-card:hover {
+        transform: translateY(-5px);
+        background: #ffffff;
+        box-shadow: 0 15px 30px rgba(0,0,0,0.05);
+        border-color: #cbd5e1;
+    }
+
+    /* Evidenziazione specifica per la scheda AI */
+    .font-ai-highlight {
+        background: linear-gradient(180deg, #f8fafc 0%, rgba(114, 9, 183, 0.03) 100%);
+        border: 1px solid rgba(114, 9, 183, 0.15);
+    }
+    .font-ai-highlight:hover {
+        border-color: #7209b7;
+    }
+
+    .mkt-icon-wrap {
+        width: 50px;
+        height: 50px;
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.4rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .mkt-icon-wrap.c-blue { background: rgba(58, 134, 240, 0.1); color: #3a86f0; }
+    .mkt-icon-wrap.c-orange { background: rgba(255, 183, 3, 0.1); color: #ffb703; }
+    .mkt-icon-wrap.c-purple { background: rgba(114, 9, 183, 0.1); color: #7209b7; }
+
+    .mkt-card h3 {
+        font-size: 1.2rem;
+        color: #0f172a;
+        margin-bottom: 0.8rem;
+        font-weight: 600;
+    }
+
+    .mkt-card p {
+        font-size: 0.9rem;
+        color: #64748b;
+        line-height: 1.6;
+        margin-bottom: 1.5rem;
+    }
+
+    .mkt-list {
+        list-style: none;
+    }
+
+    .mkt-list li {
+        font-size: 0.85rem;
+        color: #334155;
+        margin-bottom: 0.6rem;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-weight: 500;
+    }
+
+    .text-blue { color: #3a86f0; }
+    .text-orange { color: #ffb703; }
+    .text-purple { color: #7209b7; }
+
+    /* Timeline Flusso di Lavoro */
+    .mkt-flow-container {
+        border-top: 1px solid #e2e8f0;
+        padding-top: 3rem;
+    }
+
+    .flow-title {
+        text-align: center;
+        font-size: 1.1rem;
+        color: #0f172a;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        margin-bottom: 2.5rem;
+    }
+
+    .mkt-flow {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 1.5rem;
+        position: relative;
+    }
+
+    .flow-step {
+        text-align: center;
+        position: relative;
+    }
+
+    /* Linea connettiva tra i passi del flusso (attiva solo su desktop) */
+    .flow-step:not(:last-child)::after {
+        content: '';
+        position: absolute;
+        top: 20px;
+        left: 60%;
+        width: 80%;
+        height: 2px;
+        background: #e2e8f0;
+        z-index: 1;
+    }
+
+    .flow-circle {
+        width: 42px;
+        height: 42px;
+        background: #1e3a8a;
+        color: #ffffff;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 700;
+        margin: 0 auto 1rem auto;
+        position: relative;
+        z-index: 2;
+        box-shadow: 0 4px 10px rgba(30, 58, 138, 0.2);
+    }
+
+    .flow-step h5 {
+        font-size: 0.95rem;
+        color: #0f172a;
+        margin-bottom: 0.4rem;
+        font-weight: 600;
+    }
+
+    .flow-step p {
+        font-size: 0.8rem;
+        color: #64748b;
+        line-height: 1.4;
+        padding: 0 10px;
+    }
+
+    /* RESPONSIVE DESIGN */
+    @media (max-width: 992px) {
+        .mkt-grid { grid-template-columns: 1fr; gap: 1.5rem; }
+        .mkt-flow { grid-template-columns: repeat(2, 1fr); gap: 2rem; }
+        .flow-step:not(:last-child)::after { display: none; }
+    }
+
+    @media (max-width: 576px) {
+        .mkt-flow { grid-template-columns: 1fr; }
+        .marketing-infographic { padding: 2rem 1rem; }
+    }
+</style>
